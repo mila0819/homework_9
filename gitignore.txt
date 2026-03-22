@@ -1,0 +1,4 @@
+7/.env
+.idea
+12/var-1.vmem
+13/.env
